@@ -1,0 +1,504 @@
+/* Font */
+@font-face {
+  font-family: "Helvetica";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica"),
+    url("./assets/fonts/Helvetica.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica Oblique";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica Oblique"),
+    url("./assets/fonts/Helvetica-Oblique.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica Compressed";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica Compressed"),
+    url("./assets/fonts/helvetica-compressed-5871d14b6903a.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica Rounded Bold";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica Rounded Bold"),
+    url("./assets/fonts/helvetica-rounded-bold-5871d05ead8de.woff")
+      format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica"),
+    url("./assets/fonts/Helvetica-Bold.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica Bold Oblique";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica Bold Oblique"),
+    url("./assets/fonts/Helvetica-BoldOblique.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Helvetica Light";
+  font-style: normal;
+  font-weight: normal;
+  src:
+    local("Helvetica Light"),
+    url("./assets/fonts/helvetica-light-587ebe5a59211.woff") format("woff");
+}
+
+/* General style */
+:root {
+  --primary-color: rgb(0, 113, 227);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "SF Pro Display";
+  font-weight: 400;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.btn {
+  font-size: 17px;
+  line-height: 1;
+  font-weight: 400;
+  border: 1px solid var(--primary-color);
+  padding: 11px 21px;
+  color: #fff;
+  border-radius: 980px;
+  letter-spacing: 1px;
+  transition: all 0.5 ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-white {
+  background-color: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.btn-white:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(255, 255, 255, 0.8);
+}
+
+.navbar {
+  padding: 0px 16px;
+  font-size: 14px;
+  line-height: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon-apple {
+  width: 14px;
+  height: 44px;
+}
+
+.icon-search {
+  width: 15px;
+  height: 44px;
+}
+
+.navbar a {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 400;
+  font-family: "Helvetica Light";
+}
+
+/* Section Iphone 17 */
+#iphone-17-black {
+  margin-top: 46px;
+  background-image: url("./assets/image/hero_iphone.jpg");
+}
+
+#iphone-17-white {
+  background-image: url("./assets/image/hero_iphone_white.jpg");
+  margin-top: 20px;
+}
+
+#iphone-17-white p {
+  color: #000;
+}
+
+#iphone-17-white h1 {
+  color: #000;
+}
+
+#macbook-air {
+  background-image: url(./assets/image/macbook_air.jpg);
+  margin-top: 20px;
+}
+
+#macbook-air p {
+  color: #6e6e73;
+  font-size: 21px;
+}
+
+#macbook-air h1 {
+  color: #000;
+}
+
+#macbook-air h5 {
+  color: #000;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.product {
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 580px;
+}
+
+.product-content {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  padding-top: 50px;
+  text-align: center;
+}
+
+.product-content h1 {
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 600;
+  font-family: "SF Pro Display";
+  margin-bottom: 16px;
+}
+
+.product-content p {
+  font-size: 28px;
+  line-height: 1;
+  font-family: "SF Pro Display";
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.cta-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Section grid product */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.grid-items-product {
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.watch-nine {
+  background-image: url(./assets/image/apple_watch.jpg);
+}
+
+.watch-ultra {
+  background-image: url(./assets/image/apple_watch_white.jpg);
+}
+
+.ipad {
+  background-image: url(./assets/image/ipad.jpg);
+}
+
+.ipad-pro {
+  background-image: url(./assets/image/ipad_black.jpg);
+}
+
+.mackbook {
+  background-image: url(./assets/image/macbook_white.jpg);
+}
+
+.airpods {
+  background-image: url(./assets/image/airpods.jpg);
+}
+
+.watch-nine h5 {
+  color: #fff;
+}
+
+.watch-ultra h5 {
+  color: #000;
+}
+
+.airpods h2 {
+  color: #fff;
+}
+
+.airpods p {
+  color: #fff;
+}
+
+.grid-items-product img {
+  margin-top: 60px;
+}
+
+.grid-items-product h5 {
+  font-size: 21px;
+  font-family: "SF Pro Display";
+  margin-bottom: 18px;
+}
+
+.logo-product {
+  margin-bottom: 10px;
+  height: 53px;
+  width: auto;
+}
+
+.product-item h2 {
+  margin-top: 53px;
+  margin-bottom: 4px;
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.product-item p {
+  margin-bottom: 18px;
+  font-size: 21px;
+  line-height: 1.2;
+  letter-spacing: normal;
+  font-family: "SF Pro Display";
+}
+
+.ipad-pro h2 {
+  color: #fff;
+}
+
+.ipad-pro p {
+  color: #fff;
+}
+
+/* Carousel */
+#apple-tv {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 668px;
+  margin-bottom: 12px;
+}
+
+.carousel-item {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transition:
+    transform 0.5s ease-in-out,
+    visibility 0.5s ease-in-out;
+  visibility: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 55px;
+  padding-bottom: 50px;
+}
+
+.carousel-content p {
+  color: #fff;
+  font-family: "SF Pro Display";
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.carousel-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.carousel-control span {
+  background-color: rgba(0, 0, 0, 0.4);
+  height: 8px;
+  width: 8px;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.carousel-control .active {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-item.active {
+  visibility: visible;
+  z-index: 22;
+  position: relative;
+  transform: translateX(0%);
+}
+
+.carousel-item.previous {
+  visibility: visible;
+  z-index: 11;
+  cursor: pointer;
+  transform: translateX(-100%);
+}
+
+.carousel-item.next {
+  visibility: visible;
+  z-index: 10;
+  cursor: pointer;
+  transform: translateX(100%);
+}
+
+.carousel-item.move-left {
+  transform: translateX(-100%);
+  visibility: visible;
+}
+
+.carousel-item.move-right {
+  transform: translateX(100%);
+  visibility: visible;
+}
+
+.carousel-item.enter-right {
+  transform: translateX(0%);
+  visibility: visible;
+}
+
+.carousel-item.enter-left {
+  transform: translateX(0%);
+  visibility: visible;
+}
+
+/* Footer */
+footer {
+  background-color: rgb(245, 245, 247);
+  font-size: 12px;
+  font-family: "SF Pro Display";
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.subscribe {
+  color: rgba(0, 0, 0, 0.56);
+}
+
+.line {
+  border-color: rgba(0, 0, 0, 0.16);
+  margin: 14px 0;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  font-family: "SF Pro Display";
+  color: rgba(0, 0, 0, 0.72);
+}
+
+.list-footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.list-footer ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.retail {
+  color: rgba(0, 0, 0, 0.56);
+  font-size: 12px;
+}
+
+.list-copyright {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(0, 0, 0, 0.56);
+}
+
+strong {
+  font-weight: normal;
+}
